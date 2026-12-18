@@ -5,3 +5,61 @@
 html {
   font-size: 10px;
 }
+
+body {
+  background: 
+  radial-gradient(circle at 68% 42%, rgba(24, 184, 212, 0.75) 0%, rgba(24, 184, 212, 0) 48%),
+  radial-gradient(circle at 36% 32%, rgba(162, 28, 235, 0.9) 0%, rgba(162, 28, 235, 0) 52%),
+  radial-gradient(circle at 48% 52%, #1d24e8 0%, #2b189c 45%, #160f54 68%, rgba(22, 15, 84, 0) 82%);
+  /* To fill in the empty sides, I added a background-color that matches my gradient's outer edge and ensures my container stretches across the full screen. */
+  background-color: #060d18;
+  height: 100vh;
+  width: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(4, 1fr);
+}
+
+.grid-items {
+  border: 0.1rem solid gray;
+  font-size: 2rem;
+  background-color: white;
+}
+
+.box3, .box7, .box10, .box11, .box12, .box15 {
+  border-left: 0.5rem solid black;
+}
+
+.box1, .box2, .box3, .box4, .box5, .box8, .box9, .box10, .box11 {
+  border-bottom: 0.5rem solid black;
+}
+
+.prompt {
+  position: absolute;
+  top: 0%;
+  right: 0%;  
+}
+
+.answer {
+  width: 50%;
+  height: 50%;
+  text-align: center;
+}
+
+.special {
+  border: none;
+  font-size: 2rem;
+}
+
+@media only screen and (min-width: 475px) {
+  html {
+    font-size: 16px;
+  }
+}
